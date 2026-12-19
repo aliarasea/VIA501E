@@ -1,0 +1,88 @@
+pyproject.toml
+  h_b1a61064d52deb 11
+src/classnotes/pandas_part1/pandas_norway_carsales/pandas_norway_newcarsales.ipynb
+  h_b1a61064d52deb 43,53-148,160-168,612,626
+src/classnotes/pandas_part2/.ipynb_checkpoints/pandas-lecture-part2-checkpoint.ipynb
+  h_b1a61064d52deb 1-4460
+src/classnotes/pandas_part2/pandas-lecture-part2.ipynb
+  h_b1a61064d52deb 1-1986
+src/classnotes/pandas_part2/pandas_chipotle/.ipynb_checkpoints/pandas_chipotle_problems-checkpoint.ipynb
+  h_b1a61064d52deb 1-625
+src/classnotes/pandas_part2/pandas_chipotle/.ipynb_checkpoints/pandas_chipotle_solutions-checkpoint.ipynb
+  h_b1a61064d52deb 1-2851
+src/classnotes/pandas_part2/pandas_chipotle/chipotle.tsv
+  h_b1a61064d52deb 1-4623
+src/classnotes/pandas_part2/pandas_chipotle/pandas_chipotle_problems.ipynb
+  h_b1a61064d52deb 1-1459
+src/classnotes/pandas_part2/pandas_chipotle/pandas_chipotle_solutions.ipynb
+  h_b1a61064d52deb 1-2851
+src/classnotes/pandas_part2/tips.csv
+  h_b1a61064d52deb 1-245
+src/classnotes/pandas_part3/.ipynb_checkpoints/pandas-lecture-part3-checkpoint.ipynb
+  h_b1a61064d52deb 1-3836
+src/classnotes/pandas_part3/pandas-lecture-part3.ipynb
+  h_b1a61064d52deb 1-2909
+"src/classnotes/pandas_part3/pandas_movie_lens/.ipynb_checkpoints/pandas_movielens (1)-checkpoint.ipynb"
+  h_b1a61064d52deb 1-3222
+src/classnotes/pandas_part3/pandas_movie_lens/.ipynb_checkpoints/pandas_movielens_problems-checkpoint.ipynb
+  h_b1a61064d52deb 1-3212
+src/classnotes/pandas_part3/pandas_movie_lens/.ipynb_checkpoints/pandas_movielens_short-checkpoint.ipynb
+  h_b1a61064d52deb 1-1175
+src/classnotes/pandas_part3/pandas_movie_lens/ml-1m/README
+  h_b1a61064d52deb 1-170
+src/classnotes/pandas_part3/pandas_movie_lens/ml-1m/movies.dat
+  h_b1a61064d52deb 1-3883
+src/classnotes/pandas_part3/pandas_movie_lens/ml-1m/ratings.dat
+  h_b1a61064d52deb 1-1000209
+src/classnotes/pandas_part3/pandas_movie_lens/ml-1m/users.dat
+  h_b1a61064d52deb 1-6040
+src/classnotes/pandas_part3/pandas_movie_lens/pandas_movielens_problems.ipynb
+  h_b1a61064d52deb 1-1424
+src/classnotes/pandas_part3/pandas_movie_lens/pandas_movielens_solutions.ipynb
+  h_b1a61064d52deb 1-3282
+src/classnotes/pandas_part3/pandas_sanfrancisco_salary/.ipynb_checkpoints/pandas_sanfrancisco_salary-checkpoint.ipynb
+  h_b1a61064d52deb 1-1436
+src/classnotes/pandas_part3/pandas_sanfrancisco_salary/.ipynb_checkpoints/pandas_sanfrancisco_salary_problems-checkpoint.ipynb
+  h_b1a61064d52deb 1-439
+src/classnotes/pandas_part3/pandas_sanfrancisco_salary/Salaries.csv
+  h_b1a61064d52deb 1-148655
+src/classnotes/pandas_part3/pandas_sanfrancisco_salary/pandas_sanfrancisco_salary_problems.ipynb
+  h_b1a61064d52deb 1-465
+src/classnotes/pandas_part3/pandas_sanfrancisco_salary/pandas_sanfrancisco_salary_solutions.ipynb
+  h_b1a61064d52deb 1-1452
+src/classnotes/pandas_part3/timeseries_istanbul/.ipynb_checkpoints/pandas_timeseries_istanbul_problems-checkpoint.ipynb
+  h_b1a61064d52deb 1-1565
+src/classnotes/pandas_part3/timeseries_istanbul/.ipynb_checkpoints/pandas_timeseries_istanbul_solutions-checkpoint.ipynb
+  h_b1a61064d52deb 1-1565
+src/classnotes/pandas_part3/timeseries_istanbul/istanbul_temp.txt
+  h_b1a61064d52deb 1-32437
+src/classnotes/pandas_part3/timeseries_istanbul/pandas_timeseries_istanbul_problems.ipynb
+  h_b1a61064d52deb 1-2054
+src/classnotes/pandas_part3/timeseries_istanbul/pandas_timeseries_istanbul_solutions.ipynb
+  h_b1a61064d52deb 1-1565
+src/classnotes/pandas_part3/timeseries_weather2012/.ipynb_checkpoints/Untitled-checkpoint.ipynb
+  h_b1a61064d52deb 1-1777
+src/classnotes/pandas_part3/timeseries_weather2012/.ipynb_checkpoints/pandas_weather2012_problems-checkpoint.ipynb
+  h_b1a61064d52deb 1-1777
+src/classnotes/pandas_part3/timeseries_weather2012/pandas_weather2012_problems.ipynb
+  h_b1a61064d52deb 1-1777
+src/classnotes/pandas_part3/timeseries_weather2012/pandas_weather2012_solutions.ipynb
+  h_b1a61064d52deb 1-1777
+src/classnotes/pandas_part3/timeseries_weather2012/weather_2012.csv
+  h_b1a61064d52deb 1-8785
+src/midterm/aliaras_via501e_homework2.ipynb
+  h_b1a61064d52deb 213,227
+uv.lock
+  h_b1a61064d52deb 10-52,62-162,205-213,243-280,307,315
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "6920bc9f22b4e412fccc22f33f1580d92c29c14f",
+  "prompts": {},
+  "humans": {
+    "h_b1a61064d52deb": {
+      "author": "Ali Aras <aliaras@outlook.com>"
+    }
+  }
+}
