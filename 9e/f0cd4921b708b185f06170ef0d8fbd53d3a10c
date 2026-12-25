@@ -1,0 +1,14 @@
+src/__init__.py
+  h_b1a61064d52deb 3-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9ef0cd4921b708b185f06170ef0d8fbd53d3a10c",
+  "prompts": {},
+  "humans": {
+    "h_b1a61064d52deb": {
+      "author": "Ali Aras <aliaras@outlook.com>"
+    }
+  }
+}
